@@ -1,0 +1,155 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 232 336)
+	(text "Top" (rect 5 0 26 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 304 25 316)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "RESET" (rect 0 0 37 14)(font "Arial" (font_size 8)))
+		(text "RESET" (rect 21 27 58 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "CLK" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 43 44 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 216 32)
+		(output)
+		(text "PC4_IF[31..0]" (rect 0 0 74 14)(font "Arial" (font_size 8)))
+		(text "PC4_IF[31..0]" (rect 121 27 195 41)(font "Arial" (font_size 8)))
+		(line (pt 216 32)(pt 200 32)(line_width 3))
+	)
+	(port
+		(pt 216 48)
+		(output)
+		(text "Instr_ID[31..0]" (rect 0 0 77 14)(font "Arial" (font_size 8)))
+		(text "Instr_ID[31..0]" (rect 118 43 195 57)(font "Arial" (font_size 8)))
+		(line (pt 216 48)(pt 200 48)(line_width 3))
+	)
+	(port
+		(pt 216 64)
+		(output)
+		(text "ALUResult_MEM[31..0]" (rect 0 0 128 14)(font "Arial" (font_size 8)))
+		(text "ALUResult_MEM[31..0]" (rect 67 59 195 73)(font "Arial" (font_size 8)))
+		(line (pt 216 64)(pt 200 64)(line_width 3))
+	)
+	(port
+		(pt 216 80)
+		(output)
+		(text "WriteData_WB[31..0]" (rect 0 0 118 14)(font "Arial" (font_size 8)))
+		(text "WriteData_WB[31..0]" (rect 77 75 195 89)(font "Arial" (font_size 8)))
+		(line (pt 216 80)(pt 200 80)(line_width 3))
+	)
+	(port
+		(pt 216 96)
+		(output)
+		(text "RegWrite_WB" (rect 0 0 79 14)(font "Arial" (font_size 8)))
+		(text "RegWrite_WB" (rect 116 91 195 105)(font "Arial" (font_size 8)))
+		(line (pt 216 96)(pt 200 96))
+	)
+	(port
+		(pt 216 112)
+		(output)
+		(text "WriteReg_WB[4..0]" (rect 0 0 107 14)(font "Arial" (font_size 8)))
+		(text "WriteReg_WB[4..0]" (rect 88 107 195 121)(font "Arial" (font_size 8)))
+		(line (pt 216 112)(pt 200 112)(line_width 3))
+	)
+	(port
+		(pt 216 128)
+		(output)
+		(text "ALUResult_WB[31..0]" (rect 0 0 122 14)(font "Arial" (font_size 8)))
+		(text "ALUResult_WB[31..0]" (rect 73 123 195 137)(font "Arial" (font_size 8)))
+		(line (pt 216 128)(pt 200 128)(line_width 3))
+	)
+	(port
+		(pt 216 144)
+		(output)
+		(text "ReadData_WB[31..0]" (rect 0 0 118 14)(font "Arial" (font_size 8)))
+		(text "ReadData_WB[31..0]" (rect 77 139 195 153)(font "Arial" (font_size 8)))
+		(line (pt 216 144)(pt 200 144)(line_width 3))
+	)
+	(port
+		(pt 216 160)
+		(output)
+		(text "MemtoReg_WB" (rect 0 0 86 14)(font "Arial" (font_size 8)))
+		(text "MemtoReg_WB" (rect 109 155 195 169)(font "Arial" (font_size 8)))
+		(line (pt 216 160)(pt 200 160))
+	)
+	(port
+		(pt 216 176)
+		(output)
+		(text "ForwardA[1..0]" (rect 0 0 87 14)(font "Arial" (font_size 8)))
+		(text "ForwardA[1..0]" (rect 108 171 195 185)(font "Arial" (font_size 8)))
+		(line (pt 216 176)(pt 200 176)(line_width 3))
+	)
+	(port
+		(pt 216 192)
+		(output)
+		(text "ForwardB[1..0]" (rect 0 0 86 14)(font "Arial" (font_size 8)))
+		(text "ForwardB[1..0]" (rect 109 187 195 201)(font "Arial" (font_size 8)))
+		(line (pt 216 192)(pt 200 192)(line_width 3))
+	)
+	(port
+		(pt 216 208)
+		(output)
+		(text "PCWrite" (rect 0 0 44 14)(font "Arial" (font_size 8)))
+		(text "PCWrite" (rect 151 203 195 217)(font "Arial" (font_size 8)))
+		(line (pt 216 208)(pt 200 208))
+	)
+	(port
+		(pt 216 224)
+		(output)
+		(text "FlushIDEX" (rect 0 0 56 14)(font "Arial" (font_size 8)))
+		(text "FlushIDEX" (rect 139 219 195 233)(font "Arial" (font_size 8)))
+		(line (pt 216 224)(pt 200 224))
+	)
+	(port
+		(pt 216 240)
+		(output)
+		(text "PCSrc[1..0]" (rect 0 0 63 14)(font "Arial" (font_size 8)))
+		(text "PCSrc[1..0]" (rect 132 235 195 249)(font "Arial" (font_size 8)))
+		(line (pt 216 240)(pt 200 240)(line_width 3))
+	)
+	(port
+		(pt 216 256)
+		(output)
+		(text "FlushIFID" (rect 0 0 50 14)(font "Arial" (font_size 8)))
+		(text "FlushIFID" (rect 145 251 195 265)(font "Arial" (font_size 8)))
+		(line (pt 216 256)(pt 200 256))
+	)
+	(port
+		(pt 216 272)
+		(output)
+		(text "FlushEXMEM" (rect 0 0 71 14)(font "Arial" (font_size 8)))
+		(text "FlushEXMEM" (rect 124 267 195 281)(font "Arial" (font_size 8)))
+		(line (pt 216 272)(pt 200 272))
+	)
+	(drawing
+		(rectangle (rect 16 16 200 304))
+	)
+)
